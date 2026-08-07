@@ -1,4 +1,4 @@
-<h2 align="center">2nd Yr. BS Electronics Engineering 📡</h2>
+<h3 align="center">2nd Yr. BS Electronics Engineering 📡</h3>
 <p align="center">Interested in Backend Programming</p>
 
 <div align="center">
