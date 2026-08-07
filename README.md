@@ -1,5 +1,5 @@
 <h2 align="center">2nd Yr. BS Electronics Engineering 📡</h2>
-<p align="center">Interested in Cybersecurity & Backend Programming</p>
+<p align="center">Interested in Backend Programming</p>
 
 <div align="center">
   
